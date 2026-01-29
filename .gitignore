@@ -1,0 +1,7 @@
+/.DS_Store
+
+# Ignore composer cache
+/playground/vendor/
+
+# Ignore MySQL data directory
+/mysql/

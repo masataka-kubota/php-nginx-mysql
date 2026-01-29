@@ -1,0 +1,12 @@
+{
+    "config": {
+        "platform": {
+            "php": "8.5"
+        }
+    },
+    "require-dev": {
+        "php-debugbar/php-debugbar": "^3.3",
+        "laravel/pint": "^1.27",
+        "phpstan/phpstan": "^2.1"
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Playground",
+  "dockerComposeFile": ["compose.yml"],
+  "service": "web",
+  "mounts": [
+    // Mounting root directory for monorepo
+    "source=${localWorkspaceFolder},target=/workspace,type=bind"
+  ],
+  "workspaceFolder": "/workspace/playground",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "[php]": {
+          "editor.defaultFormatter": "open-southeners.laravel-pint"
+        },
+        // Settings to make `.git` in the parent directory of the workspace recognized within the container
+        "git.openRepositoryInParentFolders": "always"
+      },
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "codeium.codeium",
+        "intellsmi.comment-translate",
+        "mosapride.zenkaku",
+        "oderwat.indent-rainbow",
+        "open-southeners.laravel-pint",
+        "sanderronde.phpstan-vscode",
+        "streetsidesoftware.code-spell-checker"
+      ]
+    }
+  }
+}
